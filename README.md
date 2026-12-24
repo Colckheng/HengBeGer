@@ -1,3 +1,5 @@
+[![Protected by Tracebit Community Edition](https://raw.githubusercontent.com/tracebit-com/tracebit-community-action/main/assets/badges/tracebit-badge.svg)](https://community.tracebit.com/supplychainattacks)
+
 # HengBeGer
 
 > 绝区零 / 崩坏：星穹铁道 / 货币战争 多源资料采集与图鉴系统 —— 一个自建、可离线、可上云的开放式游戏资料库。
